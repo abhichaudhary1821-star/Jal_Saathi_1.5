@@ -1,0 +1,31 @@
+state,region,river,district,year,monsoon_rainfall_mm,peak_flood_level_m, flood_duration_days, affected_area_sq_km, casualties, displacements, severity, flood_frequency, notes
+Punjab,Central,Beas,Kapurthala,2025,485,8.2,12,450,2,12500,High,Once in 5 years,Heavy monsoon flooding
+Punjab,Central,Beas,Hoshiarpur,2025,520,9.1,15,680,5,18500,High,Once in 5 years,Major flood event
+Punjab,Central,Sutlej,Ferozepur,2025,380,7.5,8,320,1,8500,Moderate,Once in 7 years,Significant flooding
+Punjab,Central,Sutlej, Ludhiana,2025,410,8.0,10,420,3,11200,High,Once in 5 years,Urban flooding
+Punjab,Central,Sutlej,Pathankot,2025,445,7.8,11,380,2,9800,High,Once in 5 years,River breach
+Punjab,Central,Ghaggar,Patiala,2025,320,6.2,6,180,0,4200,Low,Once in 10 years,Minor flooding
+Punjab,Central,Ghaggar,Ambala,2025,350,6.5,7,210,1,5800,Moderate,Once in 8 years,Flash flood
+Punjab,Southern,Ravi,Gurdaspur,2025,580,10.2,18,820,8,22000,Severe,Once in 3 years,Major disaster
+Punjab,Southern,Ravi,Amritsar,2025,520,9.5,14,650,4,16500,High,Once in 4 years,Widespread damage
+Punjab,Western,Satluj,Bhagtanwala,2025,420,8.5,12,480,3,13200,High,Once in 5 years,Dam overflow
+Punjab,Western,Canal, Muktsar,2025,280,4.5,4,120,0,2800,Low,Once in 12 years,Canal breach
+Punjab,Western,Canal,Fazilka,2025,310,5.2,5,150,1,3500,Moderate,Once in 10 years,Minor breach
+Assam,Northeast,Brahmaputra,Dhubri,2025,890,52.8,25,2800,45,185000,Extreme,Annual,Brahmaputra overflow
+Assam,Northeast,Brahmaputra,Goalpara,2025,820,50.5,22,2200,32,145000,Extreme,Annual,Massive flooding
+Assam,Northeast,Brahmaputra,Nagaon,2025,780,48.2,20,1900,28,125000,Extreme,Annual,Severe damage
+Assam,Northeast,Brahmaputra,Jorhat,2025,650,42.5,16,1200,15,85000,High,Annual,River erosion
+Assam,Northeast,Brahmaputra,Dibrugarh,2025,620,40.8,14,980,12,72000,High,Annual,Flooding
+Assam,Northeast,Barak,Karimganj,2025,720,18.5,18,1500,22,98000,Severe,Annual,Barak tributary
+Assam,Northeast,Subansiri,Lakhimpur,2025,680,25.2,16,1100,18,78000,Severe,Annual,Flash floods
+Assam,Northeast,Dibang,Lower Dibang Valley,2025,750,28.5,19,1300,25,92000,Severe,Annual,Hill torrent
+Assam,Northeast,Lohit,Lohit,2025,820,32.1,21,1600,35,115000,Extreme,Annual,Major flood
+Manipur,Imphal Valley,Imphal,Bishnupur,2025,680,12.5,14,450,8,32000,Severe,Annual,Loktak overflow
+Manipur,Imphal Valley,Imphal,Imphal East,2025,720,14.2,16,580,12,45000,Extreme,Annual,Capital affected
+Manipur,Imphal Valley,Imphal,Imphal West,2025,690,13.8,15,520,10,38000,Severe,Annual,Urban flooding
+Manipur,Hill,Barak (Kohima),Senapati,2025,850,8.5,12,380,5,28000,High,Once in 3 years,Hill flooding
+Manipur,Hill,Chakpi,Tamenglong,2025,920,6.2,8,220,3,15000,Moderate,Once in 4 years,Flash flood
+Manipur,Hill,Dikhu,Longleng,2025,780,5.8,7,180,2,12000,Moderate,Once in 5 years,River overflow
+Manipur,Hill,Namdring,Tuensang,2025,820,6.5,9,250,4,18000,Moderate,Once in 4 years,Remote area
+Manipur,Northeast,Brahmaputra (Tibetan),Chandel,2025,650,4.2,5,120,1,8500,Low,Once in 6 years,Border area
+Manipur,Southeast,Chindwin,Churachandpur,2025,580,3.8,4,90,0,5500,Low,Once in 8 years,Minor flood

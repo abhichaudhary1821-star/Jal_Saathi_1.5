@@ -1,0 +1,19 @@
+station_code,station_name,river,state,lat,lon,warning_level,danger_level
+GANGA_ALLAHABAD,Allahabad,Ganga,Uttar Pradesh,25.42,81.84,54.0,56.0
+GANGA_PATNA,Patna,Ganga,Bihar,25.60,85.13,50.0,52.0
+GANGA_VARANASI,Varanasi,Ganga,Uttar Pradesh,25.28,82.99,53.0,55.0
+GANGA_BHAGALPUR,Bhagalpur,Ganga,Bihar,25.24,86.97,48.0,50.0
+BRAHMAPUTRA_DIBRUGARH,Dibrugarh,Brahmaputra,Assam,27.48,95.04,106.0,108.0
+BRAHMAPUTRA_GUWAHATI,Guwahati,Brahmaputra,Assam,26.17,91.75,52.0,54.0
+GODAVARI_BHADRACHALAM,Bhadrachalam,Godavari,Telangana,17.55,80.62,20.0,22.0
+GODAVARI_DOWLAISWARAM,Dowlaiswaram,Godavari,Andhra Pradesh,16.91,81.53,15.0,17.0
+KRISHNA_VIJAYAWADA,Vijayawada,Krishna,Andhra Pradesh,16.52,80.62,14.0,16.0
+KRISHNA_HUBLI,Hubli,Krishna,Karnataka,15.36,75.12,12.0,14.0
+MAHANADI_SAMBALPUR,Sambalpur,Mahanadi,Odisha,21.44,83.90,65.0,68.0
+MAHANADI_CUTTACK,Cuttack,Mahanadi,Odisha,20.47,85.88,55.0,58.0
+NARMADA_BHOPAL,Bhopal,Narmada,Madhya Pradesh,23.26,77.40,418.0,420.0
+NARMADA_BROACH,Broach,Narmada,Gujarat,21.70,73.15,15.0,17.0
+TAPI_SURAT,Surat,Tapi,Gujarat,21.17,72.83,14.5,16.0
+KAVERI_TIRUCHIRAPPALLI,Tiruchirappalli,Kaveri,Tamil Nadu,10.79,78.69,8.0,10.0
+INDUS_JAMMU,Jammu,Indus,Jammu & Kashmir,32.73,74.87,25.0,27.0
+BEAS_MT_ABU,Mt. Abu,Beas,Rajasthan,24.60,72.70,8.0,10.0

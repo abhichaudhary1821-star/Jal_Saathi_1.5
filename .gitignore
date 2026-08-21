@@ -1,0 +1,22 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# Environment / secrets
+.env
+.env.*
+
+# Model artifacts (regenerable via training)
+models/artifacts/*.joblib
+
+# Local databases
+data/*.db
+data/*.db-wal
+data/*.db-shm
+
+# OS noise
+Thumbs.db
+.DS_Store

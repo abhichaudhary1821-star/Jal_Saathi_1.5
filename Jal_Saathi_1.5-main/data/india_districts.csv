@@ -1,0 +1,155 @@
+state,district,lat,lon,region
+Andhra Pradesh,Anantapur,14.68,77.6,South
+Andhra Pradesh,Chittoor,13.42,79.15,South
+Andhra Pradesh,East Godavari,16.83,82.06,South
+Andhra Pradesh,Guntur,16.3,80.26,South
+Andhra Pradesh,Krishna,16.17,80.62,South
+Andhra Pradesh,Prakasam,15.74,79.97,South
+Andhra Pradesh,Srikakulam,18.9,83.9,South
+Andhra Pradesh,Visakhapatnam,17.69,83.29,South
+Andhra Pradesh,Vizianagaram,18.49,83.42,South
+Andhra Pradesh,West Godavari,16.83,81.33,South
+Arunachal Pradesh,Itanagar,27.08,93.69,Northeast
+Arunachal Pradesh,Tawang,27.47,91.87,Northeast
+Assam,Guwahati,26.17,91.75,Northeast
+Assam,Dibrugarh,27.48,95.04,Northeast
+Assam,Jorhat,26.75,94.22,Northeast
+Assam,Sivasagar,26.9,94.42,Northeast
+Assam,Tezpur,26.63,92.8,Northeast
+Bihar,Patna,25.6,85.13,East
+Bihar,Gaya,24.79,85.01,East
+Bihar,Bhagalpur,25.24,86.97,East
+Bihar,Muzaffarpur,26.29,85.41,East
+Bihar,Darbhanga,26.15,85.9,East
+Bihar,Samastipur,25.86,85.78,East
+Bihar,Rohtas,25.0,84.0,East
+Bihar,Madhubani,26.36,86.07,East
+Chhattisgarh,Raipur,21.25,81.63,Central
+Chhattisgarh,Bilaspur,22.07,82.16,Central
+Chhattisgarh,Durg,21.19,81.28,Central
+Chhattisgarh,Rajnandgaon,21.03,81.03,Central
+Chhattisgarh,Korba,22.35,82.67,Central
+Goa,Panaji,15.49,73.83,West
+Gujarat,Ahmedabad,23.03,72.58,West
+Gujarat,Surat,21.17,72.83,West
+Gujarat,Vadodara,22.31,73.19,West
+Gujarat,Rajkot,22.3,70.8,West
+Gujarat,Bhavnagar,21.77,72.15,West
+Gujarat,Jamnagar,22.47,70.07,West
+Gujarat,Gandhinagar,23.22,72.65,West
+Gujarat,Anand,22.56,72.95,West
+Gujarat,Kheda,22.75,73.11,West
+Haryana,Gurgaon,28.46,77.03,North
+Haryana,Faridabad,28.45,77.32,North
+Haryana,Panipat,29.39,76.97,North
+Haryana,Karnal,29.69,76.99,North
+Haryana,Rohtak,28.9,76.57,North
+Haryana,Sonipat,28.99,77.02,North
+Haryana,Ambala,30.33,76.83,North
+Himachal Pradesh,Shimla,31.1,77.17,North
+Himachal Pradesh,Kullu,31.96,77.11,North
+Himachal Pradesh,Manali,32.64,77.19,North
+Himachal Pradesh,Dharamshala,32.22,76.32,North
+Jammu & Kashmir,Srinagar,34.09,74.8,North
+Jammu & Kashmir,Jammu,32.73,74.87,North
+Jammu & Kashmir,Anantnag,33.73,75.15,North
+Jharkhand,Ranchi,23.34,85.31,East
+Jharkhand,Jamshedpur,22.8,86.2,East
+Jharkhand,Dhanbad,23.79,86.43,East
+Jharkhand,Bokaro Steel City,23.67,86.15,East
+Karnataka,Bangalore Urban,12.97,77.59,South
+Karnataka,Mysore,12.3,76.65,South
+Karnataka,Mangalore,12.91,74.86,South
+Karnataka,Belgaum,15.85,74.5,South
+Karnataka,Hubli-Dharwad,15.36,75.12,South
+Karnataka,Gulbarga,17.33,76.84,South
+Karnataka,Bellary,15.1,76.92,South
+Karnataka,Tumkur,13.34,77.1,South
+Karnataka,Dharwad,15.46,75.0,South
+Kerala,Thiruvananthapuram,8.52,76.92,South
+Kerala,Kochi,9.93,76.26,South
+Kerala,Kozhikode,11.26,75.78,South
+Kerala,Thrissur,10.53,76.22,South
+Kerala,Kannur,11.87,75.59,South
+Madhya Pradesh,Bhopal,23.26,77.4,Central
+Madhya Pradesh,Indore,22.72,75.86,Central
+Madhya Pradesh,Gwalior,26.22,78.17,Central
+Madhya Pradesh,Jabalpur,23.17,79.95,Central
+Madhya Pradesh,Ujjain,23.18,75.77,Central
+Madhya Pradesh,Sagar,23.23,78.78,Central
+Madhya Pradesh,Dewas,22.96,76.07,Central
+Madhya Pradesh,Satna,24.57,80.83,Central
+Maharashtra,Mumbai,19.08,72.88,West
+Maharashtra,Pune,18.52,73.86,West
+Maharashtra,Nagpur,21.15,79.08,West
+Maharashtra,Nashik,20.0,73.78,West
+Maharashtra,Aurangabad,19.88,75.32,West
+Maharashtra,Thane,19.18,73.07,West
+Maharashtra,Solapur,17.68,75.92,West
+Maharashtra,Kolhapur,16.7,74.24,West
+Maharashtra,Latur,18.4,76.55,West
+Maharashtra,Mumbai Suburban,19.07,72.87,West
+Manipur,Imphal,24.67,93.93,Northeast
+Meghalaya,Shillong,25.58,91.87,Northeast
+Mizoram,Aizawl,23.73,92.72,Northeast
+Nagaland,Kohima,25.67,94.11,Northeast
+Odisha,Bhubaneswar,20.27,85.84,East
+Odisha,Cuttack,20.47,85.88,East
+Odisha,Rourkela,22.26,84.88,East
+Odisha,Berhampur,19.32,84.78,East
+Odisha,Sambalpur,21.44,83.9,East
+Odisha,Puri,19.81,85.83,East
+Punjab,Ludhiana,30.9,75.85,North
+Punjab,Amritsar,31.64,74.87,North
+Punjab,Jalandhar,31.33,75.58,North
+Punjab,Patiala,30.34,76.38,North
+Punjab,Bathinda,30.21,75.2,North
+Punjab,Hoshiarpur,31.53,75.77,North
+Punjab,Kapurthala,31.42,75.39,North
+Rajasthan,Jaipur,26.91,75.79,North
+Rajasthan,Jodhpur,26.28,73.02,North
+Rajasthan,Udaipur,24.58,73.68,North
+Rajasthan,Kota,25.18,75.84,North
+Rajasthan,Bikaner,28.02,73.32,North
+Rajasthan,Ajmer,26.47,74.64,North
+Rajasthan,Alwar,27.57,76.62,North
+Rajasthan,Bharatpur,27.22,77.5,North
+Sikkim,Gangtok,27.33,88.62,Northeast
+Tamil Nadu,Chennai,13.08,80.27,South
+Tamil Nadu,Coimbatore,11.0,76.96,South
+Tamil Nadu,Madurai,9.93,78.12,South
+Tamil Nadu,Tiruchirappalli,10.79,78.69,South
+Tamil Nadu,Salem,11.66,78.14,South
+Tamil Nadu,Tiruppur,11.11,77.34,South
+Tamil Nadu,Vellore,12.92,79.13,South
+Tamil Nadu,Erode,11.34,77.73,South
+Telangana,Hyderabad,17.37,78.48,South
+Telangana,Warangal,17.98,79.59,South
+Telangana,Karimnagar,18.44,79.16,South
+Telangana,Nizamabad,18.67,78.09,South
+Telangana,Khammam,17.25,80.15,South
+Telangana,Rangareddy,17.3,77.95,South
+Tripura,Agartala,23.84,91.27,Northeast
+Uttar Pradesh,Lucknow,26.85,80.95,North
+Uttar Pradesh,Kanpur,26.44,80.33,North
+Uttar Pradesh,Varanasi,25.28,82.99,North
+Uttar Pradesh,Agra,27.18,78.0,North
+Uttar Pradesh,Meerut,28.99,77.7,North
+Uttar Pradesh,Allahabad,25.44,81.84,North
+Uttar Pradesh,Aligarh,27.88,78.07,North
+Uttar Pradesh,Bareilly,28.36,79.42,North
+Uttar Pradesh,Moradabad,28.84,78.71,North
+Uttar Pradesh,Gorakhpur,26.76,83.37,North
+Uttarakhand,Dehradun,30.33,78.06,North
+Uttarakhand,Haridwar,29.96,78.17,North
+Uttarakhand,Rishikesh,30.11,78.29,North
+Uttarakhand,Nainital,29.38,79.43,North
+Uttarakhand,Haldwani,29.22,79.52,North
+West Bengal,Kolkata,22.57,88.36,East
+West Bengal,Howrah,22.59,88.31,East
+West Bengal,Durgapur,23.5,87.32,East
+West Bengal,Asansol,23.68,86.97,East
+West Bengal,Siliguri,26.72,88.43,East
+West Bengal,Bardhaman,23.23,87.85,East
+West Bengal,Malda,25.01,88.14,East
+West Bengal,Kharagpur,22.34,87.32,East

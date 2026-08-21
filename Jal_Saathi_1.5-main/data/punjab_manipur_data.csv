@@ -1,0 +1,39 @@
+state,district,region,lat,lon,population,risk_level,severity,river,main_risk_factors,flood_frequency,avg_rainfall_mm,groundwater_level_m
+Punjab,Amritsar,Central,31.64,74.87,2500000,High,High,Ravi,Urban flooding|River breach,Once in 4 years,520,18.5
+Punjab,Ludhiana,Central,30.9,75.85,3500000,High,High,Sutlej,Urban flooding|Industrial,Once in 5 years,410,22.0
+Punjab,Hoshiarpur,Central,31.53,75.77,1200000,High,High,Beas,Hill influx|Flash flood,Once in 5 years,520,15.2
+Punjab,Gurdaspur,Southern,32.73,74.87,1000000,Severe,Severe,Ravi,Major flood|Dam overflow,Once in 3 years,580,12.8
+Punjab,Pathankot,Central,32.28,75.65,600000,High,High,Beas,River breach|Flash flood,Once in 5 years,445,16.5
+Punjab,Kapurthala,Central,31.42,75.39,800000,High,High,Beas,Heavy monsoon,Once in 5 years,485,17.2
+Punjab,Ferozepur,Western,30.95,74.62,1000000,Moderate,Moderate,Sutlej,Canal breach|Agricultural,Once in 7 years,380,20.5
+Punjab,Patiala,Central,30.34,76.38,1500000,Low,Low,Ghaggar,Minor flooding,Once in 10 years,320,24.0
+Punjab,Ambala,North,30.33,76.83,1200000,Moderate,Moderate,Ghaggar,Flash flood,Once in 8 years,350,21.5
+Punjab,Moga,Central,30.81,75.17,1000000,Moderate,Low,Sutlej,Agricultural runoff,Once in 8 years,350,19.5
+Punjab,Fazilka,Western,30.4,74.08,250000,Moderate,Moderate,Canal,Minor breach,Once in 10 years,310,23.0
+Punjab,Bathinda,North,30.21,75.2,1200000,Low,Low,Ghaggar,Dry area,Once in 12 years,280,26.5
+Punjab,Muktsar,Western,30.52,74.52,300000,Low,Low,Canal,Minor flood,Once in 12 years,280,25.0
+Punjab,Sangrur,Central,30.24,75.83,1200000,Low,Low,Ghaggar,Agricultural,Once in 10 years,300,22.5
+Punjab,Tarn Taran,Central,31.45,75.25,600000,Moderate,Moderate,Beas,River flooding,Once in 6 years,420,18.0
+Punjab,Karnal,North,29.69,76.98,1500000,Low,Low,Ghaggar,Minor,Once in 10 years,290,25.0
+Manipur,Imphal East,Northeast,24.78,93.95,450000,Extreme,Extreme,Imphal,Loktak overflow|Urban,Annual,720,8.5
+Manipur,Imphal West,Northeast,24.82,93.93,500000,Severe,Severe,Imphal,Urban flooding|Capital,Annual,690,9.2
+Manipur,Bishnupur,Northeast,24.62,93.77,250000,Severe,Severe,Imphal,Loktak overflow,Annual,680,10.0
+Manipur,Senapati,Hill,25.0,94.0,300000,High,High,Barak,Hill flooding|Flash flood,Once in 3 years,850,7.5
+Manipur,Tamenglong,Hill,24.75,93.55,150000,Moderate,Moderate,Chakpi,Flash flood,Once in 4 years,920,6.8
+Manipur,Longleng,Hill,25.55,94.15,150000,Moderate,Moderate,Dikhu,River overflow,Once in 5 years,780,7.2
+Manipur,Tuensang,Hill,25.45,94.65,200000,Moderate,Moderate,Namdring,Remote area flood,Once in 4 years,820,6.5
+Manipur,Chandel,Hill,24.35,93.95,180000,Low,Low,Brahmaputra,Border area,Once in 6 years,650,8.0
+Manipur,Churachandpur,Southeast,24.35,93.55,140000,Low,Low,Chindwin,Minor flood,Once in 8 years,580,9.5
+Manipur,Ukhrul,Hill,25.15,94.45,100000,Low,Low,Lamphel,Flash flood,Once in 5 years,750,7.0
+Manipur,Kangpokpi,Hill,25.15,93.55,250000,Moderate,Moderate,Barak,Hill flooding,Once in 5 years,780,6.8
+Manipur,Tengnoupal,Hill,24.25,93.95,50000,Low,Low,Chindwin,Minor,Once in 8 years,550,9.0
+Delhi,New Delhi,Central,28.63,77.21,1400000,High,Severe,Yamuna,Urban flooding|Industrial,Once in 3 years,611,25.5
+Delhi,North Delhi,North,28.68,77.23,1800000,High,High,Yamuna,Sewage overflow|Urban,Once in 4 years,590,28.0
+Delhi,South Delhi,South,28.48,77.24,2200000,Moderate,Moderate,Yamuna,Water scarcity|Urban,Once in 6 years,580,32.0
+Delhi,East Delhi,East,28.65,77.28,1500000,High,High,Yamuna,Drain congestion|Urban,Once in 3 years,605,26.5
+Delhi,West Delhi,West,28.65,77.12,2000000,Moderate,Moderate,Yamuna,Water shortage|Urban,Once in 5 years,595,30.0
+Delhi,Central Delhi,Central,28.63,77.25,1100000,High,High,Yamuna,Urban flooding|Congestion,Once in 4 years,600,27.5
+Delhi,Gurugram,South,28.46,77.03,1500000,Moderate,Moderate,Yamuna,Groundwater depletion,Once in 8 years,550,42.0
+Delhi,Noida,East,28.57,77.32,800000,Moderate,Moderate,Yamuna,Industrial|Urban,Once in 6 years,580,35.0
+Delhi,Faridabad,South,28.27,77.32,1800000,High,High,Yamuna,Water scarcity|Industrial,Once in 5 years,560,38.0
+Delhi,Ghaziabad,East,28.67,77.42,1700000,High,High,Yamuna,Drain pollution|Urban,Once in 4 years,590,33.0
